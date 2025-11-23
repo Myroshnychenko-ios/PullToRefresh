@@ -10,6 +10,9 @@
 		286046A52ED0AC3D00CBA02C /* Application_iosApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 286046A12ED0AC3D00CBA02C /* Application_iosApp.swift */; };
 		286046A62ED0AC3D00CBA02C /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 286046A32ED0AC3D00CBA02C /* ContentView.swift */; };
 		286046A72ED0AC3D00CBA02C /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 286046A22ED0AC3D00CBA02C /* Assets.xcassets */; };
+		286046AF2ED2550E00CBA02C /* View + Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 286046AE2ED2550E00CBA02C /* View + Extensions.swift */; };
+		286046B42ED256C300CBA02C /* RefreshableScrollView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 286046B32ED256C300CBA02C /* RefreshableScrollView.swift */; };
+		286046B62ED2576A00CBA02C /* ScrollDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 286046B52ED2576A00CBA02C /* ScrollDelegate.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -17,6 +20,9 @@
 		286046A12ED0AC3D00CBA02C /* Application_iosApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Application_iosApp.swift; sourceTree = "<group>"; };
 		286046A22ED0AC3D00CBA02C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		286046A32ED0AC3D00CBA02C /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		286046AE2ED2550E00CBA02C /* View + Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "View + Extensions.swift"; sourceTree = "<group>"; };
+		286046B32ED256C300CBA02C /* RefreshableScrollView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RefreshableScrollView.swift; sourceTree = "<group>"; };
+		286046B52ED2576A00CBA02C /* ScrollDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScrollDelegate.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -51,7 +57,9 @@
 			children = (
 				286046A82ED0AC5200CBA02C /* App */,
 				286046AA2ED0AC6C00CBA02C /* Features */,
+				286046B02ED2561C00CBA02C /* Components */,
 				286046A92ED0AC6000CBA02C /* Resources */,
+				286046AC2ED254E800CBA02C /* Utils */,
 			);
 			path = "Application-ios";
 			sourceTree = "<group>";
@@ -86,6 +94,39 @@
 				286046A32ED0AC3D00CBA02C /* ContentView.swift */,
 			);
 			path = Content;
+			sourceTree = "<group>";
+		};
+		286046AC2ED254E800CBA02C /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+				286046AD2ED254FF00CBA02C /* Extensions */,
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		286046AD2ED254FF00CBA02C /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				286046AE2ED2550E00CBA02C /* View + Extensions.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		286046B02ED2561C00CBA02C /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				286046B22ED2566C00CBA02C /* RefreshableScroll */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		286046B22ED2566C00CBA02C /* RefreshableScroll */ = {
+			isa = PBXGroup;
+			children = (
+				286046B32ED256C300CBA02C /* RefreshableScrollView.swift */,
+				286046B52ED2576A00CBA02C /* ScrollDelegate.swift */,
+			);
+			path = RefreshableScroll;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -160,7 +201,10 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				286046AF2ED2550E00CBA02C /* View + Extensions.swift in Sources */,
+				286046B62ED2576A00CBA02C /* ScrollDelegate.swift in Sources */,
 				286046A52ED0AC3D00CBA02C /* Application_iosApp.swift in Sources */,
+				286046B42ED256C300CBA02C /* RefreshableScrollView.swift in Sources */,
 				286046A62ED0AC3D00CBA02C /* ContentView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
